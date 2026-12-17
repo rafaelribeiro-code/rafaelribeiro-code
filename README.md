@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou Rafael Ribeiro 👋
+Estudante do Ensino Médio aprendendo programação.
 
-<!--
-**rafaelribeiro-code/rafaelribeiro-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔧 Interesse: corrigir bugs, criar e reparar scripts, desenvolver mods
+📚 Estudando agora: Python
+🎯 Objetivo: trabalhar com desenvolvimento de software
+🌎 Idiomas: português (nativo) e inglês
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm Rafael Ribeiro 👋
+High school student from Brazil, learning programming.
+
+🔧 Interested in: fixing bugs, writing and repairing scripts, building mods
+📚 Currently learning: Python
+🎯 Goal: work in software development
